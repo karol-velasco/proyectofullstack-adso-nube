@@ -38,7 +38,7 @@ async def startup_db_client():
 # ENDPOINTS RESTful ASÍNCRONOS
 # ==========================================
 
-@app.get("/", tags=["Raíz"])
+@app.api_route("/", methods=["GET", "HEAD"], tags=["Raíz"])
 async def root():
     return {
         "mensaje": "Bienvenido a la API TODO App Asíncrona con MongoDB (SENA ADSO)",
